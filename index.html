@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ödev Takip</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 500px;
+      margin: 40px auto;
+      padding: 0 16px;
+      background: #f5f7fa;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 16px;
+      padding: 10px 20px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    #odevListesi {
+      margin-top: 24px;
+      padding: 12px;
+      background: white;
+      border-radius: 4px;
+      min-height: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Ödev Takip</h1>
+
+  <label for="odevAdi">Ödevin adı</label>
+  <input type="text" id="odevAdi" placeholder="Örnek: Algoritma ödevi">
+
+  <label for="dersAdi">Ders</label>
+  <input type="text" id="dersAdi" placeholder="Örnek: Programlama Temelleri">
+
+  <label for="teslimTarihi">Teslim tarihi</label>
+  <input type="date" id="teslimTarihi">
+
+  <button id="kaydetButonu">Kaydet</button>
+
+  <div id="odevListesi">
+    Henüz ödev eklenmedi.
+  </div>
+
+  <script>
+    // Şimdilik boş. Bir sonraki adımda Kaydet butonuna işlev eklenecek.
+  </script>
+
+</body>
+</html>
